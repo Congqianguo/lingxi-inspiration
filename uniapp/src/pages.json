@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "灵犀",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/capture/capture",
+      "style": {
+        "navigationBarTitleText": "记录灵感",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/organize/organize",
+      "style": {
+        "navigationBarTitleText": "整理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/generate/generate",
+      "style": {
+        "navigationBarTitleText": "产出",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "灵犀",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F3F4F6",
+    "app-plus": {
+      "background": "#F3F4F6",
+      "titleNView": false
+    }
+  },
+  
+}

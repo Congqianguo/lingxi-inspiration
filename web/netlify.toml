@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[dev]
+  command = "npm run dev"
+  port = 5173
+
+[context.production]
+  [context.production.environment]
+    API_BASE_URL = "https://your-backend-url.com/api"
+
+[context.deploy-preview]
+  [context.deploy-preview.environment]
+    API_BASE_URL = "https://your-backend-url.com/api"

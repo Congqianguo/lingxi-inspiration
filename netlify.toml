@@ -1,0 +1,16 @@
+[build]
+  command = "cd web && npm ci && npm run build"
+  publish = "web/dist"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://api.your-domain.com/api/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/ws"
+  to = "wss://api.your-domain.com/ws"
+  status = 200
+
+[env]
+  VITE_API_URL = "https://api.your-domain.com"
